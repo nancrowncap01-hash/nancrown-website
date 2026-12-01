@@ -407,12 +407,12 @@ export const productTranslations: Record<
     es: {
       name: "Gorra con Palabra Bordada en el Lateral",
       description:
-        "Una palabra en letra de pincel, con bordado en relieve, rodea el lateral de la copa siguiendo su curva, y una pequeña firma se repite en la visera. El frente queda liso, así que la gorra se ve limpia de frente y enseña el nombre al girar la cabeza. La palabra lateral y la firma de la visera llevan tu propio nombre.",
+        "Una palabra en letra de pincel, bordada en plano, sigue la curva lateral de la copa blanda. Una pequeña firma se repite en la visera. El frente queda liso, así que la gorra se ve limpia de frente y enseña el nombre al girar la cabeza. La palabra lateral y la firma de la visera llevan tu propio nombre.",
       material: "Sarga de algodón",
       colors: ["Negro", "verde oliva", "azul marino", "crudo"],
       features: [
-        "Gorra de béisbol estructurada de 6 paneles, visera precurvada",
-        "Bordado en relieve en letra de pincel que rodea el lateral",
+        "Gorra de béisbol de 6 paneles de copa blanda, visera precurvada",
+        "Bordado plano en letra de pincel que rodea el lateral",
         "Pequeña firma bordada en la visera",
         "Frente liso con costura central",
         "Hebilla metálica plateada, tira negra",
@@ -422,12 +422,12 @@ export const productTranslations: Record<
     fr: {
       name: "Casquette à Mot Brodé sur le Côté",
       description:
-        "Un mot en écriture pinceau, brodé en relief, épouse le côté de la calotte en suivant sa courbe, et une petite signature se répète sur la visière. L'avant reste uni : la casquette paraît sobre de face et montre le nom quand on tourne la tête. Le mot du côté et la signature de la visière reçoivent votre propre nom.",
+        "Un mot en écriture pinceau, réalisé en broderie plate, suit la courbe du côté de la calotte souple. Une petite signature se répète sur la visière. L'avant reste uni : la casquette paraît sobre de face et montre le nom quand on tourne la tête. Le mot du côté et la signature de la visière reçoivent votre propre nom.",
       material: "Sergé de coton",
       colors: ["Noir", "olive", "bleu marine", "écru"],
       features: [
-        "Casquette de baseball structurée 6 panneaux, visière pré-incurvée",
-        "Broderie en relief en écriture pinceau autour du côté",
+        "Casquette de baseball 6 panneaux à calotte souple, visière pré-incurvée",
+        "Broderie plate en écriture pinceau sur le côté",
         "Petite signature brodée sur la visière",
         "Avant uni avec couture centrale",
         "Boucle métallique argentée, sangle noire",
@@ -437,12 +437,12 @@ export const productTranslations: Record<
     de: {
       name: "Cap mit seitlichem Schriftzug",
       description:
-        "Ein Wort in Pinselschrift, erhaben gestickt, läuft entlang der Rundung seitlich um das Kopfteil, und eine kleine Signatur wiederholt sich auf dem Schirm. Die Front bleibt schlicht: Von vorne wirkt die Cap klar, beim Drehen des Kopfes zeigt sie den Namen. Seitlicher Schriftzug und Schirmsignatur tragen Ihren eigenen Namen.",
+        "Ein Wort in Pinselschrift folgt als Flachstickerei der seitlichen Rundung des weichen Kopfteils. Eine kleine Signatur wiederholt sich auf dem Schirm. Die Front bleibt schlicht: Von vorne wirkt die Cap klar, beim Drehen des Kopfes zeigt sie den Namen. Seitlicher Schriftzug und Schirmsignatur tragen Ihren eigenen Namen.",
       material: "Baumwoll-Twill",
       colors: ["Schwarz", "Oliv", "Marineblau", "Creme"],
       features: [
-        "Strukturierte 6-Panel-Ballcap, vorgebogener Schirm",
-        "Erhabene Schriftzug-Stickerei um die Seite",
+        "6-Panel-Ballcap mit weichem Kopfteil, vorgebogener Schirm",
+        "Seitlicher Schriftzug in Flachstickerei",
         "Kleine gestickte Signatur auf dem Schirm",
         "Schlichte Front mit Mittelnaht",
         "Silberne Metallschnalle, schwarzer Riegel",

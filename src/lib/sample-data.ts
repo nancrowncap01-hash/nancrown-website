@@ -283,7 +283,7 @@ export const sampleProducts: Product[] = [
       "/images/products/side-script-embroidered-cap-5.jpg",
     ],
     description:
-      "A brush-script word in raised embroidery wraps around the side of the crown, following its curve, and a small signature repeats on the brim. The front stays plain, so the cap looks clean head-on and shows the name when you turn. Both the side word and the brim signature take your own name.",
+      "A brush-script word in flat embroidery follows the curve around the side of the soft crown, and a small signature repeats on the brim. The front stays plain, so the cap looks clean head-on and shows the name when you turn. Both the side word and the brim signature take your own name.",
     material: "Cotton twill",
     moq: 50,
     colors: [
@@ -293,8 +293,8 @@ export const sampleProducts: Product[] = [
       "cream",
     ],
     features: [
-      "6-panel structured ball cap, pre-curved brim",
-      "Raised script embroidery wrapping the side",
+      "6-panel soft-crown ball cap, pre-curved brim",
+      "Flat script embroidery wrapping the side",
       "Small signature embroidered on the brim",
       "Plain front with centre seam",
       "Silver metal buckle, black strap",

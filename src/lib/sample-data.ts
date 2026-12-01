@@ -293,7 +293,7 @@ export const sampleProducts: Product[] = [
       "cream",
     ],
     features: [
-      "6-panel soft-crown ball cap, pre-curved brim",
+      "6-panel unstructured baseball cap, pre-curved brim",
       "Flat script embroidery wrapping the side",
       "Small signature embroidered on the brim",
       "Plain front with centre seam",

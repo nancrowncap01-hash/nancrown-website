@@ -60,7 +60,7 @@
   },
   "Footer": {
     "blog": "Blog",
-    "whatsapp": "WhatsApp: @nancrowncaps",
+    "whatsapp": "WhatsApp",
     "description": "NanCrown — Professional headwear manufacturer specializing in custom baseball caps, bucket hats, snapbacks, and more.",
     "quickLinks": "Quick Links",
     "contactUs": "Contact Us",
@@ -267,7 +267,7 @@
     "getStarted": "Start Your Custom Order"
   },
   "Contact": {
-    "preferWhatsApp": "Prefer chatting? Message us on <whatsapp>WhatsApp: @nancrowncaps</whatsapp>.",
+    "preferWhatsApp": "Prefer chatting? Message us on <whatsapp>WhatsApp</whatsapp>.",
     "title": "Contact Us",
     "subtitle": "Get in Touch — We'd Love to Hear From You",
     "name": "Your Name",

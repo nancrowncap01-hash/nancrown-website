@@ -315,7 +315,7 @@ export default function ContactForm({ variant = "page", quoteProducts = [] }: Co
             <p className="mt-2 text-sm text-gray-300">
               {t.rich("preferWhatsApp", {
                 whatsapp: (chunks) => (
-                  <a href="https://wa.me/nancrowncaps" target="_blank" rel="noopener noreferrer" className="font-medium text-amber-400 underline underline-offset-2 hover:text-amber-300">
+                  <a href="https://wa.me/message/VOI3UTGWHYFGK1" target="_blank" rel="noopener noreferrer" className="font-medium text-amber-400 underline underline-offset-2 hover:text-amber-300">
                     {chunks}
                   </a>
                 ),

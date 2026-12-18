@@ -165,7 +165,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/nancrowncaps" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition-colors">
+                <a href="https://wa.me/message/VOI3UTGWHYFGK1" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition-colors">
                   {t("whatsapp")}
                 </a>
               </li>

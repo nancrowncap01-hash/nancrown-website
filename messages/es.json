@@ -60,7 +60,7 @@
   },
   "Footer": {
     "blog": "Blog",
-    "whatsapp": "WhatsApp: @nancrowncaps",
+    "whatsapp": "WhatsApp",
     "description": "NanCrown — Fabricante profesional de gorras especializado en gorras de béisbol, sombreros de pescador, snapbacks y más.",
     "quickLinks": "Enlaces Rápidos",
     "contactUs": "Contáctenos",
@@ -267,7 +267,7 @@
     "getStarted": "Iniciar Pedido Personalizado"
   },
   "Contact": {
-    "preferWhatsApp": "¿Prefieres chatear? Escríbenos por <whatsapp>WhatsApp: @nancrowncaps</whatsapp>.",
+    "preferWhatsApp": "¿Prefieres chatear? Escríbenos por <whatsapp>WhatsApp</whatsapp>.",
     "title": "Contacto",
     "subtitle": "Ponte en Contacto — Nos Encantaría Saber de Ti",
     "name": "Tu Nombre",

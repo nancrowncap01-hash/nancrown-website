@@ -60,7 +60,7 @@
   },
   "Footer": {
     "blog": "Blog",
-    "whatsapp": "WhatsApp : @nancrowncaps",
+    "whatsapp": "WhatsApp",
     "description": "NanCrown — Fabricant professionnel de casquettes spécialisé dans les casquettes de baseball, bobs, snapbacks et plus.",
     "quickLinks": "Liens Rapides",
     "contactUs": "Contactez-nous",
@@ -267,7 +267,7 @@
     "getStarted": "Démarrer Votre Commande"
   },
   "Contact": {
-    "preferWhatsApp": "Vous préférez discuter ? Écrivez-nous sur <whatsapp>WhatsApp : @nancrowncaps</whatsapp>.",
+    "preferWhatsApp": "Vous préférez discuter ? Écrivez-nous sur <whatsapp>WhatsApp</whatsapp>.",
     "title": "Contact",
     "subtitle": "Contactez-nous — Nous Serions Ravis de Vous Entendre",
     "name": "Votre Nom",

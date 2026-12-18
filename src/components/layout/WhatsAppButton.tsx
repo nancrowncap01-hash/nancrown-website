@@ -1,11 +1,11 @@
 import { useTranslations } from "next-intl";
 
-// 全站右下角 WhatsApp 悬浮按钮（2026-11-12 老板开了 WhatsApp Business @nancrowncaps）
+// 全站右下角 WhatsApp 悬浮按钮
 export default function WhatsAppButton() {
   const t = useTranslations("WhatsApp");
   return (
     <a
-      href="https://wa.me/nancrowncaps"
+      href="https://wa.me/message/VOI3UTGWHYFGK1"
       target="_blank"
       rel="noopener noreferrer"
       aria-label={t("ariaLabel")}

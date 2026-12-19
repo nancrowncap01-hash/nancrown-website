@@ -90,7 +90,13 @@ export default function CategoryEvidence({
             </>}
             <h3 className={`${plans.length ? "mt-7" : ""} text-xl font-bold text-gray-900`}>{copy.termsHeading}</h3>
             <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-gray-700">
-              {copy.terms.map((item) => <li key={item}>{item}</li>)}
+              {copy.terms.map((item) => (
+                <li key={item}>
+                  {kind === "embroidery" && locale === "en" && item.startsWith("Bulk production:")
+                    ? "Bulk production usually takes 25–30 days after pre-production sample approval and receipt of the agreed payment. Shipping time is additional."
+                    : item}
+                </li>
+              ))}
             </ul>
           </div>
         </div>

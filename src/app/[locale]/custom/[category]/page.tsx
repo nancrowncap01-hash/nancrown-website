@@ -1,3 +1,4 @@
+import OrderBrief, { quoteLabel } from "@/components/category/OrderBrief";
 import BucketBuyingGuide from "@/components/category/BucketBuyingGuide";
 import type { Metadata } from "next";
 import TruckerBuyingGuide from "@/components/TruckerBuyingGuide";
@@ -150,7 +151,7 @@ export default async function CategoryPage({
               href={def.slug === "running-caps" || def.slug === "dad-hats" ? `/contact?category=${def.slug}` : "/contact"}
               className="inline-flex items-center px-8 py-3.5 text-base font-semibold bg-amber-600 text-white rounded-lg hover:bg-amber-700 transition-colors"
             >
-              {ui.requestQuote}
+              {locale === "en" ? quoteLabel(def.slug) ?? ui.requestQuote : ui.requestQuote}
             </Link>
             <Link
               href="/pricing"
@@ -161,6 +162,8 @@ export default async function CategoryPage({
           </div>
         </div>
       </section>
+
+      {locale === "en" && <OrderBrief slug={def.slug} />}
 
       {/* 定制选项 */}
       <section className="py-16 bg-gray-50">

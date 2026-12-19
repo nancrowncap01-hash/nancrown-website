@@ -157,6 +157,7 @@ export default function CustomPage({
           >
             {t("getStarted")}
           </Link>
+          {locale === "en" && <p className="mt-4"><Link className="underline" href="/custom/private-label-hats">Explore low MOQ custom hats for private labels</Link></p>}
           <p className="mt-4">
             <Link
               href="/pricing"

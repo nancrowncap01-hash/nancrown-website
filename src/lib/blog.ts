@@ -208,8 +208,23 @@ export function getRelatedBlogPosts(sitePath: string): BlogPost[] {
 }
 
 export function getMoreBlogPosts(current: BlogPost, posts = getBlogPosts()): BlogPost[] {
-  const links = new Set(current.internal_links);
-  const overlap = (post: BlogPost) => new Set(post.internal_links.filter((link) => links.has(link))).size;
+  // Prefer a complementary buying decision over generic quote/contact links.
+  const pairs = [
+    ["custom-running-cap-features", "5-panel-vs-6-panel-caps"],
+    ["custom-running-cap-features", "surf-shop-caps-chin-strap-order"],
+    ["surf-shop-caps-chin-strap-order", "bucket-hat-fabric-brim-stitching"],
+    ["bucket-hat-fabric-brim-stitching", "5-panel-vs-6-panel-caps"],
+    ["check-china-private-label-hat-factory", "custom-hat-sample-time-checklist"],
+    ["check-china-private-label-hat-factory", "hat-tech-pack-checklist"],
+    ["retail-trucker-hats-woven-patch-order", "custom-trucker-hats-cost-50"],
+    ["retail-trucker-hats-woven-patch-order", "hat-logo-embroidery-vs-patches"],
+    ["structured-vs-unstructured-caps", "streetwear-flat-brim-snapback-order"],
+    ["structured-vs-unstructured-caps", "5-panel-vs-6-panel-caps"],
+  ];
+  const links = new Set(current.internal_links.filter((url) => url !== "/contact" && url !== "/pricing"));
+  const overlap = (post: BlogPost) =>
+    (pairs.some((pair) => pair.includes(current.slug) && pair.includes(post.slug)) ? 10 : 0) +
+    new Set(post.internal_links.filter((link) => links.has(link))).size;
   return posts
     .filter((post) => post.status === "published" && post.slug !== current.slug)
     .sort((a, b) => overlap(b) - overlap(a) || b.date_published.localeCompare(a.date_published) || a.slug.localeCompare(b.slug))

@@ -1,3 +1,4 @@
+import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
@@ -55,6 +56,7 @@ export default async function PricingPage({
         breadcrumbLabel={tNav("pricing")}
         crossLink={{ href: "/start-a-hat-brand", label: tGuides("pricingToBrand") }}
       >
+        {locale === "en" && <p className="my-5 text-center"><Link className="underline" href="/blog/hat-moq-per-color-style-size">Low MOQ custom hats — plan quantities by colour and size</Link></p>}
         <RelatedGuides locale={locale} sitePath="/pricing" />
       </GuidePage>
       <div className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">

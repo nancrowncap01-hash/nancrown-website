@@ -910,12 +910,12 @@ export const categoryDefinitions: CategoryDefinition[] = [
     content: {
       en: {
         name: "Running Caps",
-        h1: "Custom Running Hats Manufacturer for Wholesale Orders",
-        metaTitle: "Wholesale Custom Running Caps Manufacturer",
-        metaDescription: "Personalised running caps with quick-dry fabrics, laser-cut vents and your logo, direct from the manufacturer. MOQ 50 per style, colour and size.",
+        h1: "Custom Running Caps for Teams and Wholesale Orders",
+        metaTitle: "Custom Running Cap Manufacturer | Laser-Cut & Mesh Caps",
+        metaDescription: "Compare laser-perforated and mesh running caps for club and wholesale orders. Check the M0053 design, logo position and fit before sampling.",
         intro: [
           "NanCrown is a manufacturer of custom running hats and caps for wholesale orders, from club kit to activewear collections. We make personalised running caps in stretch woven polyester and quick-dry nylon, from a soft roll-brim style to 5-panel sport caps with a longer brim and side mesh windows that hold a pair of sunglasses.",
-          "Performance details are built in to your spec: laser-cut ventilation holes, mesh panels, reflective prints and trim, and an elastic cord adjuster. Your team crest, race logo or brand mark goes on in embroidery, screen print or a reflective heat-transfer print. We confirm the build on a pre-production sample in 7–15 days and produce factory-direct in Guangzhou from 50 pieces per colour.",
+          "Performance details are built in to your spec: laser-cut ventilation holes, mesh panels, reflective prints and trim, and an elastic cord adjuster. Your team crest, race logo or brand mark goes on in embroidery, screen print or a reflective heat-transfer print. We confirm the build on a pre-production sample in 7–15 days and produce factory-direct in Guangzhou from 50 pieces per style, colour and size.",
         ],
         customOptions: [
           "Fabric: lightweight stretch woven polyester, or quick-dry nylon woven.",
@@ -927,8 +927,12 @@ export const categoryDefinitions: CategoryDefinition[] = [
         ],
         faq: [
           {
+            q: "Which running cap can we use as a reference for laser perforation?",
+            a: "M0053 is a catalogue reference. Its AI-generated illustration shows the proposed vent layout, not a production sample or a performance test. Mark the desired vent area and team logo on your artwork for review.",
+          },
+          {
             q: "What is the minimum order for custom running caps?",
-            a: "Our MOQ is 50 pieces per colour, which suits a club kit run, a race-day order or a first activewear drop.",
+            a: "Our MOQ is 50 pieces per style, colour and size, which suits a club kit run, a race-day order or a first activewear drop.",
           },
           {
             q: "Can you add laser-cut vents and reflective logos?",
@@ -2272,12 +2276,12 @@ export const categoryDefinitions: CategoryDefinition[] = [
     content: {
       en: {
         name: "Embroidered Caps",
-        h1: "Custom Embroidered Caps: 3D Puff, Flat & Chain-Stitch",
-        metaTitle: "Custom Embroidered Caps: Flat, 3D & Chain-Stitch",
-        metaDescription: "Custom embroidered caps: flat, 3D puff, outline and chain-stitch embroidery. MOQ 50 per style, colour and size. Samples in 7–15 days.",
+        h1: "Custom Embroidered Caps for Brand Logos",
+        metaTitle: "Custom Embroidered Caps | Flat Stitch or 3D Puff?",
+        metaDescription: "Compare flat embroidery and raised 3D puff for custom caps. Check stroke width, thread colours and logo placement on a sample before bulk production.",
         intro: [
           "Embroidery is the most common way to put a brand on a cap, and the stitch style changes the whole look. NanCrown caps can be embroidered in raised 3D puff for bold streetwear logos, flat satin-stitch for clean wordmarks, open outline embroidery that lets the fabric show through, chain-stitch for a textured vintage feel, and appliqué for large letters.",
-          "We digitise your artwork, make a pre-production sample with it in 7–15 days after artwork and material are confirmed, and adjust thread colours and density with you before bulk. Logos can go on the front, sides, back and brim of any of our cap styles, from 50 pieces per style, colour and size. Bulk production takes about 25–30 days after sample approval and receipt of the agreed payment, plus shipping time.",
+          "We digitise your artwork, make a pre-production sample with it in 7–15 days after artwork and material are confirmed, and adjust thread colours and density with you before bulk. Logos can go on the front, sides, back and brim of any of our cap styles, from 50 pieces per style, colour and size. Bulk production usually takes 25–30 days after pre-production sample approval and receipt of the agreed payment. Shipping time is additional.",
           "3D puff embroidery has one technical limit worth knowing before you design: the thinnest part of the logo should be at least 2 mm wide, apart from the pointed ends of strokes. Thinner lines are stitched flat, or we suggest enlarging or simplifying the logo. A common build is a large raised wordmark with a small flat line of text under it. Gradients and very fine detail do not stitch well, so for those we recommend a heat-transfer print instead.",
         ],
         customOptions: [
@@ -2288,6 +2292,10 @@ export const categoryDefinitions: CategoryDefinition[] = [
           "Positions: front, sides, back and brim, in your thread colours.",
         ],
         faq: [
+          {
+            q: "Does flat embroidery require a flat cap?",
+            a: "No. Flat embroidery describes the stitching, not the shape of the cap. B0048 uses flat embroidery on the side of a soft baseball cap. Send a photo of the cap shape along with your logo.",
+          },
           {
             q: "Can you do 3D puff embroidery with a small order?",
             a: "Yes. 3D puff embroidery is available from our 50-piece-per-style, colour and size minimum and is quoted per design, depending on size and stitch count.",
@@ -2306,7 +2314,7 @@ export const categoryDefinitions: CategoryDefinition[] = [
           },
           {
             q: "How small can 3D puff embroidery go?",
-            a: "The thinnest part of the design should be at least 2 mm wide, apart from pointed stroke ends. Whether your logo is long enough to raise depends on the artwork, so send it and we will tell you honestly whether to stitch it raised, flat, or part of each.",
+            a: "For 3D puff embroidery, the narrowest part of a raised stroke should be at least 2 mm wide at finished size, except at pointed stroke tips. Whether your logo is long enough to raise depends on the artwork, so send it and we will tell you honestly whether to stitch it raised, flat, or part of each.",
           },
           {
             q: "Will the embroidery colour match my label and print exactly?",
@@ -2660,12 +2668,12 @@ export const categoryDefinitions: CategoryDefinition[] = [
     content: {
       en: {
         name: "Private Label Hats",
-        h1: "Private Label Hat Manufacturer",
-        metaTitle: "Private Label Hat Manufacturer",
-        metaDescription: "Private label caps and hats with your logo, woven labels, inside taping, hangtags and packaging. Factory in China. MOQ 50 per style, colour and size.",
+        h1: "Private Label Hats for Your Brand",
+        metaTitle: "Private Label Hats & Caps | 50 per Style, Colour and Size",
+        metaDescription: "Compare labels, logo placement and sample checks for private label hats made in China. Plan quantities by style, colour and size before you request a quote.",
         intro: [
           "Private label means the finished hat carries only your brand: your logo on the outside and your details on the inside, with no factory marks. NanCrown builds private label caps and hats from your own design or from one of our base styles, in the fabric, colours and decoration you choose.",
-          "Inside and out, the branding is yours: woven labels, printed inside taping, custom hardware, hangtags and packaging. We confirm every detail on a pre-production sample in 7–15 days, produce from 50 pieces per colour, and can quote DDP delivery so you know your landed cost up front.",
+          "Inside and out, the branding is yours: woven labels, printed inside taping, custom hardware, hangtags and packaging. We confirm every detail on a pre-production sample in 7–15 days, produce from 50 pieces per style, colour and size, and can quote DDP delivery so you know your landed cost up front.",
         ],
         customOptions: [
           "Outside: embroidery, patches, printing or appliqué in your artwork.",
@@ -2676,8 +2684,12 @@ export const categoryDefinitions: CategoryDefinition[] = [
         ],
         faq: [
           {
+            q: "Are private label caps individually bagged as standard?",
+            a: "No. By default, 25 caps share one poly bag in one inner box. Four inner boxes make one export carton of 100 caps. Individual bags are custom packaging and require separate confirmation.",
+          },
+          {
             q: "Do you make private label hats with a low MOQ?",
-            a: "Yes, from 50 pieces per colour, per style, with your own labels and packaging on the first order.",
+            a: "Yes, from 50 pieces per style, colour and size, with your own labels and packaging on the first order.",
           },
           {
             q: "Will your factory name appear on the hats?",

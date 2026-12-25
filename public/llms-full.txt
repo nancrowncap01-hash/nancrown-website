@@ -272,6 +272,7 @@ German: https://nancrown.com/de
 
 Blog: https://nancrown.com/blog — Practical English articles on custom hats, samples and ordering.
 <!-- BEGIN:blog-list -->
+- [How to Read a Hat Factory Quote](https://nancrown.com/blog/read-hat-factory-quote): Read a custom hat factory quote line by line: compare the build, decoration, sample, packing, shipping and payment terms.
 - [Private Label Hats: Labels, Tags and Packaging](https://nancrown.com/blog/private-label-hat-labels-tags-packaging): Plan woven labels, inside taping, hangtags and packaging for private label hats, and learn what to confirm before ordering.
 - [Custom Golf Caps for Teams and Clubs](https://nancrown.com/blog/custom-golf-caps-team-club): Plan custom golf caps for a team or club, from fabric and logo placement to sample approval and delivery scheduling.
 - [Hat Factory MOQ: Per Color, Style or Order?](https://nancrown.com/blog/hat-moq-per-color-style-size): Understand how hat minimums apply to each style, color and size, and plan a workable custom order before requesting a quote.

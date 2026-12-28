@@ -2708,7 +2708,7 @@ export const categoryDefinitions: CategoryDefinition[] = [
         metaDescription: "Gorras y sombreros con tu logo, etiquetas tejidas, cinta interior, etiquetas colgantes y embalaje. Mínimo 50 por modelo, color y talla.",
         intro: [
           "Marca propia significa que la gorra terminada lleva solo tu marca: tu logo por fuera y tus detalles por dentro, sin marcas de fábrica. En NanCrown fabricamos gorras y gorros de marca propia a partir de tu diseño o de uno de nuestros modelos base, en el tejido, los colores y la decoración que elijas.",
-          "Por dentro y por fuera, la marca es tuya: etiquetas tejidas, cinta interior estampada, herrajes personalizados, etiquetas colgantes y embalaje. Confirmamos cada detalle en una muestra de preproducción en 7–15 días, fabricamos desde 50 piezas por color y podemos cotizar la entrega DDP para que conozcas el coste final desde el principio.",
+          "Por dentro y por fuera, la marca es tuya: etiquetas tejidas, cinta interior estampada, herrajes personalizados, etiquetas colgantes y embalaje. Confirmamos cada detalle en una muestra de preproducción en 7–15 días, fabricamos desde 50 piezas por modelo, color y talla y podemos cotizar la entrega DDP para que conozcas el coste final desde el principio.",
         ],
         customOptions: [
           "Exterior: bordado, parches, estampado o aplicaciones con tu diseño.",
@@ -2720,7 +2720,7 @@ export const categoryDefinitions: CategoryDefinition[] = [
         faq: [
           {
             q: "¿Fabricáis gorras de marca propia con pedido mínimo bajo?",
-            a: "Sí, desde 50 piezas por color y por modelo, con tus propias etiquetas y embalaje desde el primer pedido.",
+            a: "Sí, desde 50 piezas por modelo, color y talla, con tus propias etiquetas y embalaje desde el primer pedido.",
           },
           {
             q: "¿Aparecerá el nombre de vuestra fábrica en las gorras?",
@@ -2770,7 +2770,7 @@ export const categoryDefinitions: CategoryDefinition[] = [
         metaDescription: "Caps und Hüte mit Ihrem Logo, Webetiketten, Innenband, Hangtags und Verpackung. Hersteller in China. Ab 50 je Modell, Farbe und Größe.",
         intro: [
           "Private Label heißt: Die fertige Cap trägt nur Ihre Marke, Ihr Logo außen und Ihre Details innen, ohne Herstellerkennzeichen. NanCrown fertigt Private-Label-Caps und -Mützen nach Ihrem eigenen Design oder auf Basis eines unserer Grundmodelle, in Stoff, Farben und Veredelung Ihrer Wahl.",
-          "Innen wie außen gehört das Branding Ihnen: gewebte Etiketten, bedrucktes Innenband, individuelle Metallteile, Hängeetiketten und Verpackung. Jedes Detail bestätigen wir an einem Vorproduktionsmuster in 7–15 Tagen, produzieren ab 50 Stück pro Farbe und kalkulieren auf Wunsch die DDP-Lieferung, damit Sie Ihre Gesamtkosten von Anfang an kennen.",
+          "Innen wie außen gehört das Branding Ihnen: gewebte Etiketten, bedrucktes Innenband, individuelle Metallteile, Hängeetiketten und Verpackung. Jedes Detail bestätigen wir an einem Vorproduktionsmuster in 7–15 Tagen, produzieren ab 50 Stück pro Modell, Farbe und Größe und kalkulieren auf Wunsch die DDP-Lieferung, damit Sie Ihre Gesamtkosten von Anfang an kennen.",
         ],
         customOptions: [
           "Außen: Stickerei, Patches, Druck oder Applikation nach Ihrer Vorlage.",
@@ -2782,7 +2782,7 @@ export const categoryDefinitions: CategoryDefinition[] = [
         faq: [
           {
             q: "Fertigen Sie Private-Label-Caps mit kleiner Mindestmenge?",
-            a: "Ja, ab 50 Stück pro Farbe und Modell, mit Ihren eigenen Etiketten und Ihrer Verpackung schon bei der ersten Bestellung.",
+            a: "Ja, ab 50 Stück pro Modell, Farbe und Größe, mit Ihren eigenen Etiketten und Ihrer Verpackung schon bei der ersten Bestellung.",
           },
           {
             q: "Erscheint Ihr Firmenname auf den Caps?",

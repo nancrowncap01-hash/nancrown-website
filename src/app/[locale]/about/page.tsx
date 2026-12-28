@@ -1,3 +1,4 @@
+import BuyerChecks from "@/components/BuyerChecks";
 import type { Metadata } from "next";
 import { use } from "react";
 import { useTranslations } from "next-intl";
@@ -189,6 +190,7 @@ export default function AboutPage({
         </div>
       </section>
 
+      {locale === "en" && <BuyerChecks page="about" locale={locale} />}
       {/* Production & Quality(已有,结构不动,文字第 2 步已更新) */}
       <section className="py-20 bg-gray-50">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

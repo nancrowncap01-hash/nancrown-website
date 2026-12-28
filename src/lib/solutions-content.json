@@ -13,7 +13,7 @@
         "metaTitle": "Custom Run Club Caps from 50 per Colour",
         "metaDescription": "Custom performance team caps for run clubs with laser-cut vents, quick-dry fabrics and reflective or embroidered logos. MOQ 50 per style, colour and size.",
         "h1": "Custom Caps for Run Clubs",
-        "lead": "A run club cap has two jobs: it has to work on a hot long run, and it has to look like the club every time you reorder. We make lightweight running caps for clubs, race organisers and running brands from 50 pieces per colour, and keep your approved spec so the next batch matches the last one.",
+        "lead": "A run club cap has two jobs: it has to work on a hot long run, and it has to look like the club every time you reorder. We make lightweight running caps for clubs, race organisers and running brands from 50 pieces per style, colour and size, and keep your approved spec so the next batch matches the last one.",
         "blocks": [
           {
             "type": "h2",
@@ -35,7 +35,7 @@
           },
           {
             "type": "p",
-            "text": "Most clubs start with one style in one or two colours. Our minimum is <b>50 pieces per colour</b>, and two colours of the same style can be combined to reach the 100-piece price tier. When the club grows, you reorder by colour from the same approved sample, so new members get the same cap."
+            "text": "Most clubs start with one style in one or two colours. Our minimum is <b>50 pieces per style, colour and size</b>, and two colours of the same style can be combined to reach the 100-piece price tier. When the club grows, you reorder by colour from the same approved sample, so new members get the same cap."
           },
           {
             "type": "steps",
@@ -50,7 +50,7 @@
               },
               {
                 "title": "Bulk production",
-                "text": "Bulk production takes 25–30 days after pre-production sample approval and receipt of the agreed payment. Shipping time is additional."
+                "text": "Bulk production normally takes 25–30 days after pre-production sample approval and receipt of the agreed payment. Shipping time is additional."
               },
               {
                 "title": "Reorder by colour",
@@ -107,7 +107,7 @@
         "faq": [
           {
             "q": "What is the minimum order for club caps?",
-            "a": "50 pieces per colour, per style. Two colours of one style can be combined to reach the 100-piece price tier."
+            "a": "50 pieces per style, colour and size. Two colours of one style can be combined to reach the 100-piece price tier."
           },
           {
             "q": "Can the logo be reflective?",
@@ -119,7 +119,7 @@
           },
           {
             "q": "Can we reorder the same cap later?",
-            "a": "Yes. We keep your approved sample spec, so a reorder only needs the colour and quantity. Bulk production takes 25–30 days after pre-production sample approval and receipt of the agreed payment. Shipping time is additional."
+            "a": "Yes. We keep your approved sample spec, so a reorder only needs the colour and quantity. Bulk production normally takes 25–30 days after pre-production sample approval and receipt of the agreed payment. Shipping time is additional."
           }
         ],
         "cta": {

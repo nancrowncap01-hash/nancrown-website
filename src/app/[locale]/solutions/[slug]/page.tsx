@@ -1,3 +1,4 @@
+import BuyerChecks from "@/components/BuyerChecks";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -69,7 +70,7 @@ export default async function SolutionPage({
         faq={content.faq}
       />
       <GuidePage
-        introductionVisual={slug === "cap-size-fit-guide" ? <CapFitDiagram locale={locale as Locale} /> : undefined}
+        introductionVisual={slug === "cap-size-fit-guide" ? <CapFitDiagram locale={locale as Locale} /> : <BuyerChecks page={slug} locale={locale} />}
         contactHref={slug === "run-clubs" ? "/contact?category=running-caps&use=run-club" : undefined}
         content={content}
         homeLabel={tNav("home")}

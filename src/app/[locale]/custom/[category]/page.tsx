@@ -1,3 +1,4 @@
+import BuyerChecks from "@/components/BuyerChecks";
 import OrderBrief, { quoteLabel } from "@/components/category/OrderBrief";
 import BucketBuyingGuide from "@/components/category/BucketBuyingGuide";
 import type { Metadata } from "next";
@@ -163,6 +164,7 @@ export default async function CategoryPage({
         </div>
       </section>
 
+      <BuyerChecks page={def.slug} locale={locale} />
       {locale === "en" && <OrderBrief slug={def.slug} />}
 
       {/* 定制选项 */}

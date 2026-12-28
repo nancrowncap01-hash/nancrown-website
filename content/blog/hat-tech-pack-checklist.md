@@ -3,8 +3,8 @@ title: "What to Include in a Hat Tech Pack"
 slug: hat-tech-pack-checklist
 meta_description: "Build a useful hat tech pack with a practical checklist for shape, measurements, materials, artwork and sample feedback."
 date_published: 2026-11-27
-date_modified: 2026-11-27
-internal_links: ["/start-a-hat-brand", "/contact"]
+date_modified: 2026-12-20
+internal_links: ["/solutions/embroidery-artwork", "/solutions/sample-approval", "/start-a-hat-brand", "/contact"]
 status: published
 ---
 # What to Include in a Hat Tech Pack
@@ -43,6 +43,17 @@ Provide the cleanest editable artwork you have and identify the intended decorat
 
 Think about how the design will sit on a curved surface and near seams. Very fine lines or small lettering may need adjustment for the chosen method or size. Ask the factory to review the artwork for suitability before sampling, and agree on any changes rather than assuming the digital image will translate exactly onto fabric.
 
+### Example revision note for a front logo
+
+Copy these fields into your tech pack for each logo. The measurements below illustrate a design change. Choose dimensions for your own cap and check them on a sample.
+
+- **File and status** — Front logo v3, for review. Replaces v2. Add the revision date and the reviewer’s name.
+- **Finished size** — Change the width from 60 mm to 55 mm. Keep the original proportions.
+- **Placement** — Center the logo on the front seam. Keep the bottom edge of the stitching 12 mm above the seam where the brim meets the crown.
+- **Sample check** — Measure the stitched width and the gap to the brim. Attach a straight-on photo and record any difference before approving the revision.
+
+If you include an AI-generated mockup, label it as a visual reference. Put the measurements on a separate drawing and flag any conflict with the artwork. For fine lettering, review the [embroidery artwork guide](/solutions/embroidery-artwork) before choosing a finished size.
+
 ## Show labels, packaging and order details
 
 Draw or describe any inside label, hangtag or packaging you want, including the text, placement and color. Supply final label artwork and check spelling carefully. If you have requirements for information that must appear on a label or packaging, share them with the factory and check the rules for the market where the hats will be sold.
@@ -53,7 +64,7 @@ Give the intended quantity by style, color and size, along with your destination
 
 Put the latest drawings, artwork and notes together, give the document a version and date, and identify the person who can approve changes. Conflicting files are a common source of avoidable rework: a revised logo in one attachment and an older size in another can leave the factory guessing. Remove superseded instructions or mark them clearly as obsolete.
 
-When a sample arrives, compare it with the current brief and gather feedback in one place. Use annotated photos and measurements to explain changes. Confirm the updated specification with the factory and retain the approved version for production. A tech pack is a working reference: it becomes more useful as open questions are resolved, not just when the first file is sent.
+Use the [sample approval checklist](/solutions/sample-approval) to compare the sample with the current brief and gather feedback in one place. Use annotated photos and measurements to explain changes. Confirm the updated specification with the factory and retain the approved version for production. A tech pack is a working reference: it becomes more useful as open questions are resolved, not just when the first file is sent.
 
 ## FAQ
 

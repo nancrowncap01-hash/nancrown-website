@@ -1,6 +1,38 @@
 import { Link } from "@/i18n/navigation";
 
 const briefs = {
+  "dad-hats": {
+    heading: "What to check on a washed dad hat sample",
+    rows: [
+      ["Shape", "Try on the finished six-panel cap. Check how low the soft crown sits and whether the brim has the curve you want."],
+      ["Wash", "Compare the washed cap with your reference in daylight. Mark where you want fading and where the colour should stay even."],
+      ["Contrast", "View the crown, brim and embroidery together after washing. Check whether fine lettering still stands out against the fabric."],
+      ["Brim wear", "Mark worn areas on a photo. Point out which rows of stitching should stay intact."],
+      ["Your brief", "Send front and side views, the logo width, a wash reference and quantities by style, colour and size."],
+    ],
+    links: [
+      ["/products/two-tone-washed-dad-cap", "See a two-tone design"],
+      ["/solutions/sample-approval", "Check a sample before approval"],
+      ["/solutions/embroidery-artwork", "Prepare logo artwork"],
+    ],
+    action: "Send your dad hat brief",
+  },
+  "cadet-caps": {
+    heading: "How to specify a custom cadet cap",
+    rows: [
+      ["Crown", "Send a side view showing the flat top and straight sides. Mark the crown height from the lower edge to the top seam."],
+      ["Fabric", "Choose washed denim or cotton. Include a close-up of the texture and fading you want."],
+      ["Lettering", "Mark the finished width of your wordmark. For raw-edge appliqué, show where the outline stitching should sit inside the cut edge."],
+      ["Brim", "Specify a clean or worn look in your brief. For a distressed edge, mark where the exposed threads should start and stop."],
+      ["Fit", "Check the sample with the back strap adjusted to your target head size. Note any pressure at the sides or gaps at the temples."],
+    ],
+    links: [
+      ["/products/washed-denim-cadet-cap", "See a washed denim design"],
+      ["/solutions/cap-size-fit-guide", "Measure for fit"],
+      ["/solutions/sample-approval", "Review a sample"],
+    ],
+    action: "Send your cadet cap brief",
+  },
   "private-label-hats": {
     heading: "Plan your first private label order",
     rows: [

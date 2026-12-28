@@ -48,7 +48,27 @@ export function getQuoteCopy(locale: string) {
   return quoteCopy[locale as keyof typeof quoteCopy] ?? quoteCopy.en;
 }
 
-// Only references in the current catalogue and the two linked categories are accepted.
+// Only fixed catalogue references become editable form text.
+const englishBriefs = {
+  "private-label-hats": ["other", "Private label hats", "Hat style and fabric", "Logo and label positions", "Quantity by style, colour and size"],
+  "golf-caps": ["other", "Golf caps", "Club or event and target date", "Logo positions and side panels", "Quantity by colour"],
+  "5-panel-caps": ["other", "5-panel caps", "Crown shape and fabric", "Front logo width and finish", "Quantity by colour"],
+  "trucker-hats": ["trucker", "Trucker hats", "Front panel and mesh colours", "Patch or embroidery details", "Quantity by colour"],
+  "bucket-hats": ["bucket", "Bucket hats", "Fabric and brim width", "Logo size and position", "Quantity by size and colour"],
+  "embroidered-caps": ["other", "Embroidered caps", "Cap style and fabric", "Logo width, placement and thread colours", "Quantity by colour"],
+  "cadet-caps": ["cadet", "Cadet caps", "Crown height and fabric", "Lettering and brim finish", "Quantity by size and colour"],
+} as const;
+
+function hasBrief(slug: string): slug is keyof typeof englishBriefs {
+  return Object.hasOwn(englishBriefs, slug);
+}
+
+export function categoryQuoteHref(slug: string, locale: string) {
+  return slug === "running-caps" || slug === "dad-hats" || (locale === "en" && hasBrief(slug))
+    ? `/contact?category=${slug}`
+    : "/contact";
+}
+
 // Arbitrary query text (including names, HTML, URLs and quantities) is never copied.
 export function resolveQuoteContext(search: string, products: QuoteProduct[], locale: string) {
   const params = new URLSearchParams(search);
@@ -71,6 +91,15 @@ export function resolveQuoteContext(search: string, products: QuoteProduct[], lo
       product: category === "running-caps" ? "running" : "baseball",
       message: `${copy.selected}: ${label}\n\n${copy.prompt}`,
       purpose: club ? copy.club : "",
+    };
+  }
+  if (locale === "en" && category && hasBrief(category)) {
+    const [option, label, ...fields] = englishBriefs[category];
+    return {
+      key: `category:${category}`,
+      product: option,
+      message: [`Enquiry from: ${label}`, ...fields.map(field => `${field}: `)].join("\n"),
+      purpose: "",
     };
   }
   return { key: "direct", product: "", message: "", purpose: "" };

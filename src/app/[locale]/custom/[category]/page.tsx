@@ -1,4 +1,5 @@
 import BuyerChecks from "@/components/BuyerChecks";
+import { categoryQuoteHref } from "@/lib/quote-context";
 import OrderBrief, { quoteLabel } from "@/components/category/OrderBrief";
 import BucketBuyingGuide from "@/components/category/BucketBuyingGuide";
 import type { Metadata } from "next";
@@ -149,7 +150,7 @@ export default async function CategoryPage({
           )}
           <div className="mt-8 flex flex-col items-center gap-3">
             <Link
-              href={def.slug === "running-caps" || def.slug === "dad-hats" ? `/contact?category=${def.slug}` : "/contact"}
+              href={categoryQuoteHref(def.slug, locale)}
               className="inline-flex items-center px-8 py-3.5 text-base font-semibold bg-amber-600 text-white rounded-lg hover:bg-amber-700 transition-colors"
             >
               {locale === "en" ? quoteLabel(def.slug) ?? ui.requestQuote : ui.requestQuote}
@@ -315,7 +316,7 @@ export default async function CategoryPage({
             {ui.ctaHeading}
           </h2>
           <Link
-            href={def.slug === "running-caps" || def.slug === "dad-hats" ? `/contact?category=${def.slug}` : "/contact"}
+            href={categoryQuoteHref(def.slug, locale)}
             className="inline-flex items-center px-8 py-3.5 text-base font-semibold bg-white text-amber-700 rounded-lg hover:bg-amber-50 transition-colors"
           >
             {ui.requestQuote}

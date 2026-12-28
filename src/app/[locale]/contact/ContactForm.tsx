@@ -103,6 +103,17 @@ export default function ContactForm({ variant = "page", quoteProducts = [] }: Co
   const formRef = useRef<HTMLFormElement>(null);
   const draftKeyRef = useRef<string | null>(null);
   const editedRef = useRef(false);
+  const templateRef = useRef("");
+  const [previousDraft, setPreviousDraft] = useState(false);
+
+  function validateBrief(form: HTMLFormElement) {
+    const field = form.elements.namedItem("message");
+    if (!(field instanceof HTMLTextAreaElement)) return;
+    const template = templateRef.current;
+    const labels = template.split("\n").map(line => line.trim());
+    const added = field.value.split("\n").some(line => line.trim() && !labels.includes(line.trim()));
+    field.setCustomValidity(template && !added ? "Please add your requirements or a question before sending." : "");
+  }
   const copy = getQuoteCopy(locale);
 
   const initializeContext = useCallback((search: string) => {
@@ -110,12 +121,19 @@ export default function ContactForm({ variant = "page", quoteProducts = [] }: Co
     const form = formRef.current;
     const context = resolveQuoteContext(search, quoteProducts, locale);
     const key = `nc_quote_draft_v1:${locale}:${context.key}`;
-    if (draftKeyRef.current === key) return;
+    if (draftKeyRef.current === key) {
+      setPreviousDraft(false);
+      return;
+    }
     // A query-only navigation can reuse this component. Preserve edited text;
     // otherwise replace the previous automatic selection with the new context.
-    if (draftKeyRef.current && editedRef.current) return;
+    if (draftKeyRef.current && editedRef.current) {
+      setPreviousDraft(true);
+      return;
+    }
     if (draftKeyRef.current) form.reset();
     draftKeyRef.current = key;
+    templateRef.current = locale === "en" && context.key.startsWith("category:") ? context.message : "";
     let saved = null;
     try {
       saved = readQuoteDraft(sessionStorage.getItem(key), Date.now());
@@ -134,11 +152,13 @@ export default function ContactForm({ variant = "page", quoteProducts = [] }: Co
         if (!field.value && typeof value === "string") field.value = value;
       }
     }
+    validateBrief(form);
   }, [locale, quoteProducts, variant]);
 
   function saveDraft() {
     editedRef.current = true;
     if (variant !== "page" || !draftKeyRef.current || !formRef.current) return;
+    validateBrief(formRef.current);
     const values: Record<string, string> = {};
     for (const name of DRAFT_FIELDS) {
       const field = formRef.current.elements.namedItem(name);
@@ -151,13 +171,16 @@ export default function ContactForm({ variant = "page", quoteProducts = [] }: Co
     if (draftKeyRef.current) {
       try { sessionStorage.removeItem(draftKeyRef.current); } catch { /* Optional storage. */ }
     }
-    // If the URL changed while edited text was protected, a cleared form now
-    // belongs to the current URL rather than the previous draft context.
+    // Clear only the displayed draft. A different destination may have its own saved text.
     const context = resolveQuoteContext(window.location.search, quoteProducts, locale);
-    draftKeyRef.current = `nc_quote_draft_v1:${locale}:${context.key}`;
-    try { sessionStorage.removeItem(draftKeyRef.current); } catch { /* Optional storage. */ }
+    const switched = draftKeyRef.current !== `nc_quote_draft_v1:${locale}:${context.key}`;
     formRef.current?.reset();
     editedRef.current = false;
+    setPreviousDraft(false);
+    if (switched) {
+      draftKeyRef.current = null;
+      initializeContext(window.location.search);
+    } else if (formRef.current) validateBrief(formRef.current);
     resetAttachments();
     setAttachmentErrorKey(null);
     setStatus("idle");
@@ -413,6 +436,11 @@ export default function ContactForm({ variant = "page", quoteProducts = [] }: Co
                 </div>
               </div>
 
+              {previousDraft && locale === "en" && (
+                <p role="status" className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
+                  You are still editing the previous enquiry. Check the style before sending. Clearing this draft will open the new selection.
+                </p>
+              )}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-1">

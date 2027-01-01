@@ -272,6 +272,7 @@ German: https://nancrown.com/de
 
 Blog: https://nancrown.com/blog — Practical English articles on custom hats, samples and ordering.
 <!-- BEGIN:blog-list -->
+- [Hat Sizing: Adjustable vs Fitted Caps](https://nancrown.com/blog/hat-sizing-adjustable-vs-fitted): Choose adjustable or fitted caps for your buyers, and learn how to measure, test and communicate the fit before ordering.
 - [Custom Cadet Caps: Shape, Fit and Decoration](https://nancrown.com/blog/cadet-cap-shape-sizing-decoration): Learn how to specify the shape, fit and decoration of a custom cadet cap for a brand or team.
 - [Camp Caps vs 5-Panel Caps: What's the Difference?](https://nancrown.com/blog/camp-caps-vs-5-panel-caps): Learn how camp caps relate to 5-panel caps, and choose a crown, brim and closure for your custom order.
 - [How to Read a Hat Factory Quote](https://nancrown.com/blog/read-hat-factory-quote): Read a custom hat factory quote line by line: compare the build, decoration, sample, packing, shipping and payment terms.
